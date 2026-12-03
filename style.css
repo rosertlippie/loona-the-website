@@ -357,8 +357,7 @@ div.desc {
   font-weight: bold;
 }
 
-.third-profile-pics {
-  max-width: 100%;          
+.third-profile-pics {          
   aspect-ratio: 1 / 1; 
   width: 100px;
 }
