@@ -1,11 +1,49 @@
 body {
   background-color: black;
   text-align: center;
+  padding-top: 160px;
 }
 
 .mainflex {
   display: flex;
   
+}
+
+.maingrid {
+  grid-template-rows: repeat(3, 1fr);
+  align-content: center;
+}
+
+div.scroll-container {
+  background-color: black;
+  overflow: auto;
+  white-space: nowrap;
+  padding: 10px;
+  max-width: 100%;
+  height: auto;
+  grid-row: 2/3;
+}
+
+div.scroll-container img {
+  padding: 10px;
+  height: 350px;
+}
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  width: 25%;
+  height: auto; 
+}
+
+.nav-bar {
+  width: 100%;
+  padding-top: 20px;
 }
 
 #email {
@@ -16,32 +54,10 @@ body {
 
 .contact-flex {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  height: 100dvh;
-  max-width: 50%;
-}
-
-iframe {
-  display: flex;
-  justify-content: center;
-  width: 500px;
-}
-
-div.scroll-container {
-  background-color: gray;
-  overflow: auto;
-  white-space: nowrap;
-  padding: 10px;
-  width: 500px;
-  height: 400px;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
   align-content: center;
-  grid-row: 1/2;
-  grid-column: 1/2;
-}
-
-div.scroll-container img {
-  padding: 10px;
-  height: 350px;
+  height: 100dvh;
 }
 
 div.scroll-container-2 {
@@ -52,7 +68,8 @@ div.scroll-container-2 {
   width: 500px;
   height: 400px;
   grid-row: 1/2;
-  grid-column: 2/2;
+  grid-column: 1/6;
+  justify-content: flex-start;
 }
 
 div.scroll-container-2 img {
@@ -60,20 +77,27 @@ div.scroll-container-2 img {
   height: 350px;
 }
 
-.embed-link {
-  width: 500px;
-  height: 400px;
-  grid-row: 2/2;
-  grid-column: 1/2;
-}
-
 .loona-info {
-  width: 500px;
-  height: 400px;
-  grid-row: 2/2;
-  grid-column: 2/2;
+  width: 100%;
+  grid-row: 1/2;
+  grid-column: 4/6;
 }
 
+.embed-link {
+  width: 100%;
+  height: auto;
+  grid-row: 2/6;
+  grid-column: 1/6;
+}
+
+.responsive-iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.body-text {
+  text-align: right;
+}
 
 a {
   text-decoration: none;
@@ -99,7 +123,7 @@ a:hover {
   background-color: black;
   display: flex;
   justify-content: center;
-  padding-top: 100px;
+  padding-top: 50px;
 }
 
 .dabutton  {
@@ -178,14 +202,14 @@ main {
 h1 {
   color: #fed103;
   font-family: myFont;
-  font-size: 8rem;
+  font-size: 5.5rem;
   text-align: center;
 }
 
 h2 {
   color: #ffffff;
   font-family: 'Courier New', Courier, monospace;
-  font-size: 3rem;
+  font-size: 2rem;
   text-align: center;
 }
 h3 {
@@ -194,12 +218,7 @@ h3 {
   text-align: center;
   color: #d5a0f4b9;
 }
-#logo {
-  width: 160px;
-  height: 200px;
-  display: flex;
-  justify-content: flex-start;
-}
+
 .nav-list {
     display: flex;
     list-style: none;
@@ -306,25 +325,26 @@ div.desc {
 }
 
 .third-profile-pics {
-  width: 100%;          
+  max-width: 100%;          
   aspect-ratio: 1 / 1; 
-  object-fit: cover;
+  width: 100px;
 }
 
 .oec-profile-pics {
-  width: 100%;          
-  aspect-ratio: 1 / 1; 
-  object-fit: cover;
-  display: flex;
-  justify-content: center;
+  max-width: 100%;          
+  aspect-ratio: 1 / 1;
 }
 
 .yyxy-profile-pics {
-  width: 100%;          
+  max-width: 100%;          
   aspect-ratio: 1 / 1; 
-  object-fit: cover;
-  display: flex;
-  justify-content: center;
+} 
+
+.member-flex {
+  display: grid;
+  grid-template-rows: repeat(12, 1fr);
+  height: 100mdvh;
+  max-width: 1200px;
 }
 
 #heejincontent {
